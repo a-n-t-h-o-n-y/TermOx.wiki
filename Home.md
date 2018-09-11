@@ -1,6 +1,6 @@
 Welcome to the CPPurses wiki!
-- [Hello, World!](HelloWorld)
+- [Hello, World!](Hello-World-Program)
 - [Widgets](Widgets)
 - [Layouts](Layouts)
 - [Events](Events)
-- [Known Bugs](KnownBugs)
+- [Known Bugs](Known-Bugs)
