@@ -3,3 +3,4 @@ Welcome to the CPPurses wiki!
 - [Widgets](Widgets)
 - [Layouts](Layouts)
 - [Events](Events)
+- [Known Bugs](KnownBugs)
