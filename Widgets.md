@@ -23,5 +23,3 @@
 - Status_bar
 - Widget_stack
 - Widget_stack_menu
-- Horizontal_layout
-- Vertical_layout
