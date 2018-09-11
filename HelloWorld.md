@@ -91,4 +91,4 @@ int main() {
     return sys.run();
 }
 ```
-![gif](docs/images/two_boxes.gif)
+[[https://github.com/a-n-t-h-o-n-y/CPPurses/blob/master/docs/images/two_boxes.gif]]
