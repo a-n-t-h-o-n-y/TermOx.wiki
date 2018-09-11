@@ -1,5 +1,5 @@
 Welcome to the CPPurses wiki!
-- [Hello, World!]()
+- [Hello, World!](HelloWorld)
 - [Widgets](Widgets)
 - [Layouts](Layouts)
 - [Events](Events)
