@@ -20,8 +20,8 @@ int main() {
     // Enable a border to be drawn around the Textbox.
     enable_border(tb);
 
-    // Set the Textbox as the main, or head Widget.
-    sys.set_head(&tb);
+    // Set the Textbox as the head Widget.
+    Tree::set_head(&tb);
 
     // Starts the event loop to display the TUI and process user input.
     return sys.run();
