@@ -2,10 +2,13 @@
 
 ### Defining a New Widget
 ```C++
-#include <cppurses/cppurses.hpp>
-#include <signals/signals.hpp>
 #include <cstdint>
 #include <utility>
+
+#include <signals/signals.hpp>
+
+#include <cppurses/cppurses.hpp>
+
 using namespace cppurses;
 
 // Button Widget that emits a signal when clicked.
@@ -22,15 +25,12 @@ class Button : public Widget {
     sig::Signal<void()> clicked;
 
    protected:
-    bool mouse_press_event(Mouse_button button,
-                           Point global,
-                           Point local,
-                           std::uint8_t device_id) override {
+    bool mouse_press_event(const Mouse_data& mouse) override {
         // Emit Signal if Left Button Pressed
-        if (button == Mouse_button::Left) {
+        if (mouse.button == Mouse_button::Left) {
             clicked();
         }
-        return Widget::mouse_press_event(button, global, local, device_id);
+        return Widget::mouse_press_event(mouse);
     }
 
     bool paint_event() override {
@@ -40,7 +40,7 @@ class Button : public Widget {
         Point position{x, y};
 
         // Put Title to Screen
-        Painter p{this};
+        Painter p{*this};
         p.put(title_, position);
 
         return Widget::paint_event();
@@ -87,7 +87,7 @@ int main() {
     System sys;
 
     Two_boxes main_widget;
-    sys.set_head(&main_widget);
+    Tree::set_head(&main_widget);
     Focus::set_focus_to(&main_widget.tbox);
 
     return sys.run();
