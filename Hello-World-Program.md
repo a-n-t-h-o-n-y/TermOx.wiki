@@ -1,3 +1,4 @@
+### main.cpp
 ```cpp
 #include <cppurses/cppurses.hpp>
 
@@ -27,4 +28,16 @@ int main() {
     return sys.run();
 }
 
+```
+
+### CMakeLists.txt
+```cmake
+cmake_minimum_required(VERSION 3.2)
+
+add_executable(main main.cpp)
+target_compile_features(main PRIVATE cxx_std_14)
+target_compile_options(main PRIVATE -Wall -Wextra)
+
+# `cppurses` if library is installed, otherwise link to actual location.
+target_link_libraries(main cppurses ncurses pthread)
 ```
