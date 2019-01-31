@@ -2,4 +2,3 @@
 - [Widgets](Widgets)
 - [Layouts](Layouts)
 - [Events](Events)
-- [Known Bugs](Known-Bugs)
