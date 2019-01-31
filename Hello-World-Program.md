@@ -5,7 +5,7 @@
 using namespace cppurses;
 
 int main() {
-    // Creating this object initializes CPPurses so it can print to the screen.
+    // Must create this object before any Widgets are created.
     System sys;
 
     // Create a text string with Attributes, known as a Glyph_string.
@@ -21,10 +21,10 @@ int main() {
     // Enable a border to be drawn around the Textbox.
     enable_border(tb);
 
-    // Set the Textbox as the head Widget.
-    Tree::set_head(&tb);
+    // Set the Textbox as the head(top-level) Widget.
+    sys.set_head(&tb);
 
-    // Starts the event loop to display the TUI and process user input.
+    // Initializes the screen and starts the user input event loop.
     return sys.run();
 }
 
