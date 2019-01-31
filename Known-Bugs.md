@@ -1,1 +1,0 @@
-- Flicker on resize when Textbox Widget does not have focus.
