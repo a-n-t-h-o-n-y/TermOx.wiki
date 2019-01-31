@@ -87,7 +87,7 @@ int main() {
     System sys;
 
     Two_boxes main_widget;
-    Tree::set_head(&main_widget);
+    sys.set_head(&main_widget);
     Focus::set_focus_to(&main_widget.tbox);
 
     return sys.run();
