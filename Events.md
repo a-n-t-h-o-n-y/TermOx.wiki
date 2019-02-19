@@ -4,8 +4,8 @@
 - Enable_event
 - Focus_event
 - Input_event
-- Key_event
-- Mouse_event
+- Key
+- Mouse
 - Move_event
 - Paint_event
 - Resize_event
