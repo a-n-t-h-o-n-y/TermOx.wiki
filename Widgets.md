@@ -11,7 +11,6 @@
 - Labeled_cycle_box
 - Labeled_number_edit
 - Line_edit
-- List.hpp
 - Log
 - Matrix_display
 - Menu
