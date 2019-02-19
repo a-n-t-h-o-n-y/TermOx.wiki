@@ -1,2 +1,3 @@
-- Horizontal Layout
-- Vertical Layout
+- Horizontal
+- Vertical
+- Stack
